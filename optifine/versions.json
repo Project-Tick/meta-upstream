@@ -1,4 +1,14 @@
 {
+    "preview_OptiFine_26.3_HD_U_K3_pre6": {
+        "filename": "preview_OptiFine_26.3_HD_U_K3_pre6.jar",
+        "download_page": "http://optifine.net/adloadx?f=preview_OptiFine_26.3_HD_U_K3_pre6.jar",
+        "label": "OptiFine HD U K3 pre6",
+        "changelog": "changelog?f=preview_OptiFine_26.3_HD_U_K3_pre6.jar",
+        "date": "09.12.2026",
+        "resolved_url": "https://optifine.net/download?f=preview_OptiFine_26.3_HD_U_K3_pre6.jar",
+        "sha256": "ed324530a1efcd9b78a80ff692f02cf03a764c0e5b4533d9889387010edb28c8",
+        "size": 8089456
+    },
     "preview_OptiFine_26.3_HD_U_K3_pre5": {
         "filename": "preview_OptiFine_26.3_HD_U_K3_pre5.jar",
         "download_page": "http://optifine.net/adloadx?f=preview_OptiFine_26.3_HD_U_K3_pre5.jar",
